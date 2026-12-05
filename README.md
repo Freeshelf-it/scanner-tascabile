@@ -18,7 +18,7 @@ Fa parte di [FreeShelf](https://freeshelf-it.github.io/), la raccolta di program
 
 ## Privacy
 
-Nessun server, nessun account, nessun cookie, nessun tracciamento. Anche i file del riconoscimento del testo sono serviti da questo stesso sito.
+Nessun server, nessun account, nessun cookie. Contiamo solo visite e utilizzi in forma anonima (senza dati personali) per sapere quante persone aiutiamo. Anche i file del riconoscimento del testo sono serviti da questo stesso sito.
 
 ## Come funziona dentro
 
